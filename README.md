@@ -85,3 +85,6 @@ npm run build
 ```
 
 See `DEMO_CHECKLIST.md` for final evidence review, presentation flow, terminology, and emergency fallback preparation.
+
+
+** Disclaimer: Generated with AI assistance; review, test, and verify before production use. ** 
